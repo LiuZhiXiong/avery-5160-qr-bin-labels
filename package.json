@@ -1,0 +1,49 @@
+{
+  "name": "avery-5160-qr-bin-labels",
+  "version": "1.0.0",
+  "description": "Millimeter-calibrated Node CLI and ESM library to generate print-ready Avery 5160 (30-up US Letter) and 4x6 thermal QR code storage bin labels from CSV.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "bin": {
+    "avery-5160-qr-bin-labels": "./bin/avery-5160-qr-bin-labels.js",
+    "qr-bin-labels": "./bin/avery-5160-qr-bin-labels.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "types/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  },
+  "keywords": [
+    "qr-code",
+    "inventory-management",
+    "sortly-alternative",
+    "avery-5160",
+    "thermal-labels",
+    "storage-bins",
+    "local-first"
+  ]
+}

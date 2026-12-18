@@ -1,0 +1,13 @@
+id,title,location,items,qr,copies
+GAR-01,Camping Gear,Garage - Rack A,"3-person tent, sleeping bags, headlamps, camp stove, fuel canisters",BIN:GAR-01,2
+GAR-02,Auto & Bike Care,Garage - Rack A,"Tire inflator, jumper cables, bike pump, chain lube, microfiber towels",BIN:GAR-02,1
+GAR-03,Lawn & Garden,Garage - Wall Shelf,"Pruning shears, sprinkler heads, hose nozzles, work gloves, twine",BIN:GAR-03,1
+ATT-01,Winter Holiday Decor,Attic - Zone B,"LED string lights, tree skirt, shatterproof ornaments, wreath hooks",BIN:ATT-01,2
+ATT-02,Autumn & Halloween,Attic - Zone B,"Porch lanterns, faux pumpkins, spiderweb netting, window silhouettes",BIN:ATT-02,1
+ATT-03,Cold Weather Gear,Attic - Zone C,"Wool blankets, ski goggles, insulated gloves, hand warmers, beanies",BIN:ATT-03,1
+WKS-01,Power Tool Accessories,Workshop - Bench 1,"1/4-inch hex bits, spade bits, sanding discs (80/120/220), jigsaw blades",BIN:WKS-01,1
+WKS-02,Electrical & Cables,Workshop - Bench 2,"Cat6 patch cables, USB-C chargers, surge strips, wire nuts, electrical tape",BIN:WKS-02,1
+WKS-03,Fasteners & Anchors,Workshop - Bench 2,"Deck screws, drywall anchors, stainless washers, zip ties, wood glue",BIN:WKS-03,1
+KIT-01,Baking & Bulk Dry Goods,Kitchen Pantry - Top,"Silicone baking mats, piping tips, parchment rolls, yeast, cocoa powder",BIN:KIT-01,1
+KIT-02,Small Appliances,Kitchen Pantry - Bottom,"Immersion blender, food scale, meat thermometer, vacuum sealer bags",BIN:KIT-02,1
+BSM-01,Emergency Preparedness,Basement - Shelf 1,"Crank radio, AA/AAA batteries, first-aid kit, water filter, glow sticks",BIN:BSM-01,2
