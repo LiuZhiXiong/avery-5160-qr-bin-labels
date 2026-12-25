@@ -2,6 +2,8 @@
 
 Millimeter-calibrated Node.js CLI and pure ESM library that turns any CSV of storage bins into crisp, print-ready **PDF QR code labels** for **Avery 5160 (30-up US Letter)** sheets and **4×6 direct thermal** printers (Rollo, Zebra, DYMO 4XL).
 
+> **Browser UI + Camera Scanner:** Prefer to generate calibrated Avery 5160 / 4×6 thermal QR bin labels and scan bins offline with your phone camera without running Node? Try **[OnceBins](https://oncebins.xiaomidi.fun/qr-code-inventory-labels)** (free for up to 100 items, zero signup, runs 100% locally in IndexedDB).
+
 ## Why This Exists
 
 - **Zero subscriptions, 100% offline**: Runs locally on your machine with plain CSV files—no accounts, no cloud uploads, no SaaS lock-in.
